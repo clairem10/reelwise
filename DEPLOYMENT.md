@@ -89,7 +89,7 @@ After provisioning, verify with two separate student accounts:
 4. Answer a quiz incorrectly: see remedial feedback without a passed result. Answer correctly: mastery updates.
 5. Sign in on another device: bookmarks, enrollment, watched progress, and passed checks persist. Switch accounts: no other user's saved items should appear.
 6. Reset the password from an email link and sign in with the new password. Sign out and verify private progress is no longer visible.
-7. Verify MP4 playback on iOS Safari and Android Chrome, plus the three externally hosted narrated players. Browser autoplay is muted and respects reduced-motion preferences; narration requires a user gesture and a supported speech-synthesis browser.
+7. Verify MP4 playback and the included narration on iOS Safari and Android Chrome. Browser autoplay is muted and respects reduced-motion preferences; narration starts on a user gesture. Check pause/resume/replay, scrolling to another reel, and opening a dialog or transcript. See `docs/NARRATION.md` for the audio update.
 
 Actual hosted email delivery, hosted Supabase RLS behavior, and deployed browser playback require the configured services and are not established by a local build.
 
@@ -107,7 +107,7 @@ Actual hosted email delivery, hosted Supabase RLS behavior, and deployed browser
 
 The former prototype's localStorage arrays are not imported as verified quiz results; students start fresh and earn mastery through database-graded checks. The old hosted prototype has not been replaced by this Vercel application.
 
-The small MP4 files are versioned in `public/videos/` and deploy with Vercel. For a large media library, upload the videos to a Supabase Storage bucket or a video CDN and update `lessons.video_path` to its HTTPS URL. Supabase Storage is not required to run this release. Hosted narrated video URLs are the approved unlisted Descript embeds; this application does not call Descript to generate content.
+The small MP4 files are versioned in `public/videos/` and the 25 prerecorded voice clips are in `public/narration/`; both deploy with Vercel. For a large media library, upload the videos to a Supabase Storage bucket or a video CDN and update `lessons.video_path` to its HTTPS URL. Supabase Storage is not required to run this release. Narration uses saved MP3s and a matching timing manifest, without Descript playback, a browser speech engine, a runtime generation API, or a database migration. Historical narrated URLs remain in the source data.
 
 This application includes no live AI/video-generation backend or file ingestion pipeline. Those services can be integrated later without changing the account/database foundation.
 

@@ -1,0 +1,777 @@
+{
+  "data140-ch01": {
+    "src": "/narration/data140-ch01-5bac84de15.mp3",
+    "duration": 15.096,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.88646
+      },
+      {
+        "start": 6.88646,
+        "end": 10.77362
+      },
+      {
+        "start": 10.77362,
+        "end": 15.02725
+      }
+    ],
+    "source": {
+      "hook": "A random draw needs a complete guest list.",
+      "transcript": [
+        "List every possible outcome before calculating a chance.",
+        "Choose uniformly from apple, banana, orange, and pear.",
+        "Only one of the four outcomes is orange, so its chance is one quarter."
+      ]
+    },
+    "spoken": [
+      "A random draw needs a complete guest list. List every possible outcome before calculating a chance.",
+      "Choose uniformly from apple, banana, orange, and pear.",
+      "Only one of the four outcomes is orange, so its chance is one quarter."
+    ]
+  },
+  "data140-ch02": {
+    "src": "/narration/data140-ch02-2faf3f72bc.mp3",
+    "duration": 20.952,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.09896
+      },
+      {
+        "start": 8.09896,
+        "end": 14.9805
+      },
+      {
+        "start": 14.9805,
+        "end": 20.90304
+      }
+    ],
+    "source": {
+      "hook": "Two invitations. One fruit. Don’t count it twice.",
+      "transcript": [
+        "An event is a collection of outcomes. Two events can overlap.",
+        "Suppose P(A)=0.6, P(B)=0.5, and P(A and B)=0.2.",
+        "Add the first two probabilities, then subtract their overlap. The result is 0.9."
+      ]
+    },
+    "spoken": [
+      "Two invitations. One fruit. Don't count it twice. An event is a collection of outcomes. Two events can overlap.",
+      "Suppose the chance of A is point six, the chance of B is point five, and the chance of both is point two.",
+      "Add the first two probabilities, then subtract their overlap. The result is 0.9."
+    ]
+  },
+  "data140-ch03": {
+    "src": "/narration/data140-ch03-9b03456c7f.mp3",
+    "duration": 16.272,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.83875
+      },
+      {
+        "start": 5.83875,
+        "end": 10.53063
+      },
+      {
+        "start": 10.53063,
+        "end": 16.2015
+      }
+    ],
+    "source": {
+      "hook": "A random variable is a scoreboard for outcomes.",
+      "transcript": [
+        "Imagine tossing a fair coin twice.",
+        "Let X count the heads. Its possible values are zero, one, and two.",
+        "The four equally likely outcomes give probabilities one quarter, one half, and one quarter."
+      ]
+    },
+    "spoken": [
+      "A random variable is a scoreboard for outcomes. Imagine tossing a fair coin twice.",
+      "Let X count the heads. Its possible values are zero, one, and two.",
+      "The four equally likely outcomes give probabilities one quarter, one half, and one quarter."
+    ]
+  },
+  "data140-ch04": {
+    "src": "/narration/data140-ch04-7334e7e231.mp3",
+    "duration": 14.616,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.33263
+      },
+      {
+        "start": 6.33263,
+        "end": 10.52492
+      },
+      {
+        "start": 10.52492,
+        "end": 14.55046
+      }
+    ],
+    "source": {
+      "hook": "The yellow-fruit clue changes the game.",
+      "transcript": [
+        "A basket holds three red apples and two yellow bananas.",
+        "You learn the selected fruit is yellow. Only two outcomes remain.",
+        "Both are bananas. Given yellow, the chance of banana is one."
+      ]
+    },
+    "spoken": [
+      "The yellow-fruit clue changes the game. A basket holds three red apples and two yellow bananas.",
+      "You learn the selected fruit is yellow. Only two outcomes remain.",
+      "Both are bananas. Given yellow, the chance of banana is one."
+    ]
+  },
+  "data140-ch05": {
+    "src": "/narration/data140-ch05-030a885734.mp3",
+    "duration": 15.984,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.50096
+      },
+      {
+        "start": 6.50096,
+        "end": 11.475
+      },
+      {
+        "start": 11.475,
+        "end": 15.93046
+      }
+    ],
+    "source": {
+      "hook": "Sometimes the easiest route is the opposite event.",
+      "transcript": [
+        "Toss a fair coin independently three times.",
+        "The only way to get no heads is TTT, with chance one eighth.",
+        "At least one head has probability one minus one eighth, or seven eighths."
+      ]
+    },
+    "spoken": [
+      "Sometimes the easiest route is the opposite event. Toss a fair coin independently three times.",
+      "The only way to get no heads is three tails in a row, with a chance of one eighth.",
+      "At least one head has probability one minus one eighth, or seven eighths."
+    ]
+  },
+  "data140-ch06": {
+    "src": "/narration/data140-ch06-0b2a285626.mp3",
+    "duration": 15.504,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.03004
+      },
+      {
+        "start": 8.03004,
+        "end": 11.48996
+      },
+      {
+        "start": 11.48996,
+        "end": 15.43925
+      }
+    ],
+    "source": {
+      "hook": "A binomial counts successes under specific rules.",
+      "transcript": [
+        "Run ten independent trials, each with success chance 0.3.",
+        "The count of successes has a binomial distribution.",
+        "Its expected count is ten times 0.3, which equals three."
+      ]
+    },
+    "spoken": [
+      "A binomial counts successes under specific rules. Run ten independent trials, each with success chance point three.",
+      "The count of successes has a binomial distribution.",
+      "Its expected count is ten times point three, which equals three."
+    ]
+  },
+  "data140-ch07": {
+    "src": "/narration/data140-ch07-fa798935ca.mp3",
+    "duration": 16.344,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.84392
+      },
+      {
+        "start": 6.84392,
+        "end": 11.60683
+      },
+      {
+        "start": 11.60683,
+        "end": 16.28483
+      }
+    ],
+    "source": {
+      "hook": "Poissonization makes some counts independent.",
+      "transcript": [
+        "Suppose the number of visitors is Poisson with mean eight.",
+        "Independently, each visitor chooses berries with probability one quarter.",
+        "The berry count is Poisson with mean two; the other count is independent of it."
+      ]
+    },
+    "spoken": [
+      "Poissonization makes some counts independent. Suppose the number of visitors is Poisson with mean eight.",
+      "Independently, each visitor chooses berries with probability one quarter.",
+      "The berry count is Poisson with mean two; the other count is independent of it."
+    ]
+  },
+  "data140-ch08": {
+    "src": "/narration/data140-ch08-0691704968.mp3",
+    "duration": 16.272,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.11558
+      },
+      {
+        "start": 8.11558,
+        "end": 11.67383
+      },
+      {
+        "start": 11.67383,
+        "end": 16.21908
+      }
+    ],
+    "source": {
+      "hook": "Expectation is a weighted balance point.",
+      "transcript": [
+        "A game pays zero tokens with chance one half and six tokens otherwise.",
+        "Multiply each payout by its probability, then add.",
+        "The expected payout is three tokens, even though the game never pays three."
+      ]
+    },
+    "spoken": [
+      "Expectation is a weighted balance point. A game pays zero tokens with chance one half and six tokens otherwise.",
+      "Multiply each payout by its probability, then add.",
+      "The expected payout is three tokens, even though the game never pays three."
+    ]
+  },
+  "data140-ch09": {
+    "src": "/narration/data140-ch09-4f71b6154c.mp3",
+    "duration": 17.496,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.96767
+      },
+      {
+        "start": 7.96767,
+        "end": 12.02075
+      },
+      {
+        "start": 12.02075,
+        "end": 17.43512
+      }
+    ],
+    "source": {
+      "hook": "Conditioning turns one big question into smaller ones.",
+      "transcript": [
+        "Half the days are busy with expected sales of ten baskets.",
+        "The other half are quiet with expected sales of four baskets.",
+        "Weight each conditional average by its probability: the overall expectation is seven."
+      ]
+    },
+    "spoken": [
+      "Conditioning turns one big question into smaller ones. Half the days are busy with expected sales of ten baskets.",
+      "The other half are quiet with expected sales of four baskets.",
+      "Weight each conditional average by its probability: the overall expectation is seven."
+    ]
+  },
+  "data140-ch10": {
+    "src": "/narration/data140-ch10-c1247f453d.mp3",
+    "duration": 16.488,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.35125
+      },
+      {
+        "start": 6.35125,
+        "end": 11.04375
+      },
+      {
+        "start": 11.04375,
+        "end": 16.43246
+      }
+    ],
+    "source": {
+      "hook": "A Markov chain carries a very short memory.",
+      "transcript": [
+        "A fruit cart moves between a market and a park.",
+        "For a Markov chain, next-step probabilities depend on its current state.",
+        "Once you know where it is now, earlier locations add no information about the next step."
+      ]
+    },
+    "spoken": [
+      "A Markov chain carries a very short memory. A fruit cart moves between a market and a park.",
+      "For a Markov chain, next-step probabilities depend on its current state.",
+      "Once you know where it is now, earlier locations add no information about the next step."
+    ]
+  },
+  "data140-ch11": {
+    "src": "/narration/data140-ch11-b4d83cf410.mp3",
+    "duration": 19.032,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.27404
+      },
+      {
+        "start": 9.27404,
+        "end": 13.50383
+      },
+      {
+        "start": 13.50383,
+        "end": 18.96783
+      }
+    ],
+    "source": {
+      "hook": "MCMC uses movement to explore a distribution.",
+      "transcript": [
+        "Build a Markov chain with the target distribution as stationary.",
+        "Detailed balance is a sufficient way to verify stationarity.",
+        "Convergence needs suitable conditions; successive samples are generally dependent."
+      ]
+    },
+    "spoken": [
+      "Markov chain Monte Carlo uses movement to explore a distribution. Build a Markov chain with the target distribution as stationary.",
+      "Detailed balance is a sufficient way to verify stationarity.",
+      "Convergence needs suitable conditions; successive samples are generally dependent."
+    ]
+  },
+  "data140-ch12": {
+    "src": "/narration/data140-ch12-7b7cd722ea.mp3",
+    "duration": 15.312,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.04071
+      },
+      {
+        "start": 7.04071,
+        "end": 10.70121
+      },
+      {
+        "start": 10.70121,
+        "end": 15.25567
+      }
+    ],
+    "source": {
+      "hook": "Variance measures squared distance from the mean.",
+      "transcript": [
+        "A random payout is zero or four, each equally likely.",
+        "Its mean is two. Each payout lies two away from the mean.",
+        "The variance is four, and the standard deviation is its square root: two."
+      ]
+    },
+    "spoken": [
+      "Variance measures squared distance from the mean. A random payout is zero or four, each equally likely.",
+      "Its mean is two. Each payout lies two away from the mean.",
+      "The variance is four, and the standard deviation is its square root: two."
+    ]
+  },
+  "data140-ch13": {
+    "src": "/narration/data140-ch13-8e3035ca8c.mp3",
+    "duration": 17.832,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.79037
+      },
+      {
+        "start": 8.79037,
+        "end": 13.13196
+      },
+      {
+        "start": 13.13196,
+        "end": 17.77971
+      }
+    ],
+    "source": {
+      "hook": "Covariance reveals why variances don’t always just add.",
+      "transcript": [
+        "For any two variables with finite second moments, include covariance.",
+        "The variance of their sum is each variance plus twice their covariance.",
+        "Independent variables have zero covariance, but the reverse need not hold."
+      ]
+    },
+    "spoken": [
+      "Covariance reveals why variances don't always just add. For any two variables with finite second moments, include covariance.",
+      "The variance of their sum is each variance plus twice their covariance.",
+      "Independent variables have zero covariance, but the reverse need not hold."
+    ]
+  },
+  "data140-ch14": {
+    "src": "/narration/data140-ch14-1ee9c18c11.mp3",
+    "duration": 22.344,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.453
+      },
+      {
+        "start": 8.453,
+        "end": 14.41954
+      },
+      {
+        "start": 14.41954,
+        "end": 22.2725
+      }
+    ],
+    "source": {
+      "hook": "Averages can look normal even when individual values don’t.",
+      "transcript": [
+        "Take a large independent, identically distributed sample.",
+        "If the population has finite, positive variance, the standardized sum approaches normal.",
+        "The standard deviation of the sample mean is population SD divided by square root of sample size."
+      ]
+    },
+    "spoken": [
+      "Averages can look normal even when individual values don't. Take a large independent, identically distributed sample.",
+      "If the population has finite, positive variance, the standardized sum approaches normal.",
+      "The standard deviation of the sample mean is population standard deviation divided by square root of sample size."
+    ]
+  },
+  "data140-ch15": {
+    "src": "/narration/data140-ch15-b498b57c7c.mp3",
+    "duration": 17.76,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.18429
+      },
+      {
+        "start": 8.18429,
+        "end": 12.45321
+      },
+      {
+        "start": 12.45321,
+        "end": 17.71196
+      }
+    ],
+    "source": {
+      "hook": "A density’s height isn’t a probability by itself.",
+      "transcript": [
+        "For a continuous variable with a density, find probability by area.",
+        "An interval probability is the integral of the density across it.",
+        "One exact point has probability zero, even if the density there is positive."
+      ]
+    },
+    "spoken": [
+      "A density's height isn't a probability by itself. For a continuous variable with a density, find probability by area.",
+      "An interval probability is the integral of the density across it.",
+      "One exact point has probability zero, even if the density there is positive."
+    ]
+  },
+  "data140-ch16": {
+    "src": "/narration/data140-ch16-7d4276dc7f.mp3",
+    "duration": 16.632,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.03721
+      },
+      {
+        "start": 9.03721,
+        "end": 12.26492
+      },
+      {
+        "start": 12.26492,
+        "end": 16.57808
+      }
+    ],
+    "source": {
+      "hook": "Transform the axis; preserve the probability.",
+      "transcript": [
+        "Let X be uniform between zero and one, and set Y=2X.",
+        "The possible values stretch across zero to two.",
+        "To keep total area one, the density drops to one half on that interval."
+      ]
+    },
+    "spoken": [
+      "Transform the axis; preserve the probability. Let X be uniform between zero and one. Set Y equal to two times X.",
+      "The possible values stretch across zero to two.",
+      "To keep total area one, the density drops to one half on that interval."
+    ]
+  },
+  "data140-ch17": {
+    "src": "/narration/data140-ch17-da28e595ca.mp3",
+    "duration": 19.44,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.177
+      },
+      {
+        "start": 8.177,
+        "end": 12.89758
+      },
+      {
+        "start": 12.89758,
+        "end": 19.38721
+      }
+    ],
+    "source": {
+      "hook": "A joint density spreads probability across a plane.",
+      "transcript": [
+        "For two continuous variables, integrate a joint density over a region.",
+        "Integrating out one coordinate gives the marginal density of the other.",
+        "For independent uniform variables on the unit square, a rectangle has probability equal to its area."
+      ]
+    },
+    "spoken": [
+      "A joint density spreads probability across a plane. For two continuous variables, integrate a joint density over a region.",
+      "Integrating out one coordinate gives the marginal density of the other.",
+      "For independent uniform variables on the unit square, a rectangle has probability equal to its area."
+    ]
+  },
+  "data140-ch18": {
+    "src": "/narration/data140-ch18-406c3bc6ad.mp3",
+    "duration": 18.408,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.1215
+      },
+      {
+        "start": 8.1215,
+        "end": 12.6125
+      },
+      {
+        "start": 12.6125,
+        "end": 18.35262
+      }
+    ],
+    "source": {
+      "hook": "Some distribution families stay familiar under addition.",
+      "transcript": [
+        "Independent normal variables add to another normal variable.",
+        "Add their means and add their variances, not their standard deviations.",
+        "Independent gamma variables with a common rate also add, by adding their shape parameters."
+      ]
+    },
+    "spoken": [
+      "Some distribution families stay familiar under addition. Independent normal variables add to another normal variable.",
+      "Add their means and add their variances, not their standard deviations.",
+      "Independent gamma variables with a common rate also add, by adding their shape parameters."
+    ]
+  },
+  "data140-ch19": {
+    "src": "/narration/data140-ch19-7a461e8f44.mp3",
+    "duration": 22.848,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.45913
+      },
+      {
+        "start": 10.45913,
+        "end": 14.70262
+      },
+      {
+        "start": 14.70262,
+        "end": 22.78283
+      }
+    ],
+    "source": {
+      "hook": "Moment generating functions turn sums into products.",
+      "transcript": [
+        "The MGF of X is the expectation of exp(tX).",
+        "When it exists near zero, its derivatives at zero give moments.",
+        "For independent X and Y, the MGF of their sum is the product of their MGFs."
+      ]
+    },
+    "spoken": [
+      "Moment generating functions turn sums into products. The moment generating function of X is the expected value of e raised to t times X.",
+      "When it exists near zero, its derivatives at zero give moments.",
+      "For independent X and Y, the moment generating function of their sum is the product of their moment generating functions."
+    ]
+  },
+  "data140-ch20": {
+    "src": "/narration/data140-ch20-caa28a64ee.mp3",
+    "duration": 22.584,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.25475
+      },
+      {
+        "start": 9.25475,
+        "end": 14.52921
+      },
+      {
+        "start": 14.52921,
+        "end": 22.52113
+      }
+    ],
+    "source": {
+      "hook": "Likelihood asks which model best explains the observations.",
+      "transcript": [
+        "Observe seven heads in ten independent tosses with a common chance p.",
+        "The likelihood is proportional to p to the seventh times (1-p) cubed.",
+        "Its maximum occurs at p=0.7. An MLE is not a posterior probability."
+      ]
+    },
+    "spoken": [
+      "Likelihood asks which model best explains the observations. Observe seven heads in ten independent tosses with a common chance p.",
+      "The likelihood is proportional to p to the seventh, times one minus p, cubed.",
+      "Its maximum occurs at p equal to point seven. An maximum likelihood estimate is not a posterior probability."
+    ]
+  },
+  "data140-ch21": {
+    "src": "/narration/data140-ch21-1bdf88a27c.mp3",
+    "duration": 22.848,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.22858
+      },
+      {
+        "start": 10.22858,
+        "end": 14.6545
+      },
+      {
+        "start": 14.6545,
+        "end": 22.78358
+      }
+    ],
+    "source": {
+      "hook": "Beta and binomial make an especially convenient pair.",
+      "transcript": [
+        "Start with a Beta(2,2) prior for a coin’s head probability.",
+        "Observe three heads and one tail in independent trials given p.",
+        "The posterior is Beta(5,3); its mean, and next-head probability, is five eighths."
+      ]
+    },
+    "spoken": [
+      "Beta and binomial make an especially convenient pair. Start with a beta prior, with parameters two and two, for the probability that a coin lands on heads.",
+      "Observe three heads and one tail in independent trials given p.",
+      "The posterior is beta, with parameters five and three. Its mean, and the probability of heads on the next toss, is five eighths."
+    ]
+  },
+  "data140-ch22": {
+    "src": "/narration/data140-ch22-2fbfa626a9.mp3",
+    "duration": 20.352,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.44375
+      },
+      {
+        "start": 7.44375,
+        "end": 14.40879
+      },
+      {
+        "start": 14.40879,
+        "end": 20.28304
+      }
+    ],
+    "source": {
+      "hook": "Conditional expectation is a prediction rule.",
+      "transcript": [
+        "When X is observed, predict Y using its conditional mean.",
+        "Among predictors based on X, this minimizes expected squared error, assuming finite second moments.",
+        "Total variance splits into the variance of conditional means and the average conditional variance."
+      ]
+    },
+    "spoken": [
+      "Conditional expectation is a prediction rule. When X is observed, predict Y using its conditional mean.",
+      "Among predictors based on X, this minimizes expected squared error, assuming finite second moments.",
+      "Total variance splits into the variance of conditional means and the average conditional variance."
+    ]
+  },
+  "data140-ch23": {
+    "src": "/narration/data140-ch23-1287745a0f.mp3",
+    "duration": 17.904,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.69958
+      },
+      {
+        "start": 8.69958,
+        "end": 13.15017
+      },
+      {
+        "start": 13.15017,
+        "end": 17.83304
+      }
+    ],
+    "source": {
+      "hook": "Joint normality is stronger than normal marginals.",
+      "transcript": [
+        "A jointly normal vector has normally distributed linear combinations.",
+        "Its mean vector and covariance matrix describe its distribution.",
+        "For jointly normal components, zero covariance implies independence."
+      ]
+    },
+    "spoken": [
+      "Joint normality is stronger than normal marginals. A jointly normal vector has normally distributed linear combinations.",
+      "Its mean vector and covariance matrix describe its distribution.",
+      "For jointly normal components, zero covariance implies independence."
+    ]
+  },
+  "data140-ch24": {
+    "src": "/narration/data140-ch24-1f98a848c3.mp3",
+    "duration": 26.544,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 13.22946
+      },
+      {
+        "start": 13.22946,
+        "end": 21.72575
+      },
+      {
+        "start": 21.72575,
+        "end": 26.48142
+      }
+    ],
+    "source": {
+      "hook": "Regression balances association and spread.",
+      "transcript": [
+        "The best linear predictor uses slope Cov(X,Y) divided by Var(X), if Var(X)>0.",
+        "Equivalently, slope is correlation times SD(Y) divided by SD(X).",
+        "This is a linear least-squares prediction, not automatically a causal effect."
+      ]
+    },
+    "spoken": [
+      "Regression balances association and spread. The best linear predictor uses the covariance of X and Y, divided by the variance of X. The variance of X must be positive.",
+      "Equivalently, the slope is correlation times the standard deviation of Y, divided by the standard deviation of X.",
+      "This is a linear least-squares prediction, not automatically a causal effect."
+    ]
+  },
+  "data140-ch25": {
+    "src": "/narration/data140-ch25-a9ad3f5cb4.mp3",
+    "duration": 23.424,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 8.23596
+      },
+      {
+        "start": 8.23596,
+        "end": 17.72125
+      },
+      {
+        "start": 17.72125,
+        "end": 23.36863
+      }
+    ],
+    "source": {
+      "hook": "Multiple regression combines several predictors.",
+      "transcript": [
+        "Arrange predictors into a vector X with covariance matrix Σ.",
+        "When Σ is invertible, the best linear slope vector solves Σβ=Cov(X,Y).",
+        "Correlated predictors must be handled together; separate simple slopes usually won’t work."
+      ]
+    },
+    "spoken": [
+      "Multiple regression combines several predictors. Arrange the predictors into a vector X, with covariance matrix sigma.",
+      "When sigma is invertible, the best linear slope vector solves this equation: sigma times beta equals the covariance of X and Y.",
+      "Correlated predictors must be handled together; separate simple slopes usually won't work."
+    ]
+  }
+}
