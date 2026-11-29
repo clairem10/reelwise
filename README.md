@@ -4,6 +4,8 @@ A mobile-first Next.js + React + TypeScript application for Vercel, with Supabas
 
 Features: email signup/confirmation/sign-in/reset, editable profiles, course enrollment, account-private bookmarks, database-graded quizzes, authored remedial feedback, watched progress and quiz mastery synced across sessions/devices. Public browsing requires no account. No mock accounts or simulated database.
 
+Narration now uses a consistent prerecorded voice for all 25 current reels, with natural pauses, spoken math, and synchronized visuals. The audio is included in `public/narration/`; see [docs/NARRATION.md](docs/NARRATION.md). Deploy to your existing Vercel project with the same Supabase settings—no database migration or voice-service key is required.
+
 Start with **[DEPLOYMENT.md](./DEPLOYMENT.md)** for Supabase migrations, environment variables, Auth URLs, and Vercel deployment. Node.js 22+ is required.
 
 ```sh
